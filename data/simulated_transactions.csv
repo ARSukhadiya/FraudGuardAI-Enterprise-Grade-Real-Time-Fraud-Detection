@@ -1,0 +1,6 @@
+transaction_id,user_id,transaction_amount,transaction_date,payment_method,location,is_fraud
+1,101,150.00,2025-09-01T10:00:00Z,Credit Card,USA,0
+2,102,25.50,2025-09-01T10:05:00Z,PayPal,UK,0
+3,103,5000.00,2025-09-01T10:10:00Z,Wire Transfer,USA,1
+4,104,75.20,2025-09-01T10:15:00Z,Credit Card,Canada,0
+5,105,1200.00,2025-09-01T10:20:00Z,Credit Card,USA,1
